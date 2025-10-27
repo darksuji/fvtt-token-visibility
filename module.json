@@ -1,10 +1,10 @@
 {
   "id": "tokenvisibility",
-  "title": "Alternative Token Visibility",
+  "title": "Alternative Token Visibility (darch's version)",
   "version": "#{VERSION}#",
   "library": "false",
   "socket": "false",
-  "manifestPlusVersion": "1.0.0",
+  "manifestPlusVersion": "1.2.0",
   "compatibility": {
     "minimum": "12",
     "verified": "12.327"
@@ -14,6 +14,10 @@
       "name": "caewok",
       "url": "https://github.com/caewok",
       "discord": "caewok"
+    }, {
+      "name": "darch",
+      "url": "https://github.com/darksuji",
+      "discord": "d4rch"
     }
   ],
   "relationships": {
